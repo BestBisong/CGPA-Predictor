@@ -31,3 +31,4 @@ if not os.path.exists('model'):
 
 joblib.dump({'model': model, 'features': X.columns.tolist()}, 'model/model.pkl')
 print(f" SUCCESS! Accuracy: {model.score(X_test, y_test):.2f}")
+#model trainig completed
